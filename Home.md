@@ -15,4 +15,4 @@ Esse repositório tem como objetivo documentar as etapas de criação do Servido
 Clique e faça [Download](https://ubuntu.com/download/server) da ISO, Escolha o idioma de sua preferência.
 
 
-[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/windowsserver2016/wiki#redes-de-computadores-ii)
+[:arrow_up: Ir para o topo](https://github.com/ciceroalvesti/ubuntuserver/wiki#redes-de-computadores-ii)
